@@ -65,8 +65,7 @@ thumbnail也可以包含标题(`caption`)
 ##navbar
 navbar是BooStrap中一个非常灵活的样式, 可以和很多其他的样式相结合
 如下的一段代码:
-<pre>
-`
+```
     <div class="navbar navbar-default">
         <div class="container-fluid">
             <div class="navbar-header">
@@ -99,8 +98,7 @@ navbar是BooStrap中一个非常灵活的样式, 可以和很多其他的样式相结合
             </div>
         </div>
     </div>
-`
-</pre>
+```
 
 最终展现结果为:
 ![panel](attachment/img/navbar.png)
