@@ -66,38 +66,38 @@ thumbnail也可以包含标题(`caption`)
 navbar是BooStrap中一个非常灵活的样式, 可以和很多其他的样式相结合
 如下的一段代码:
 ```
-    <div class="navbar navbar-default">
-        <div class="container-fluid">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar-content">
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand" href="#">SitePoint</a>
-            </div>
-            <div class="collapse navbar-collapse" id="mynavbar-content">
-                <ul class="nav navbar-nav">
-                    <li class="active"><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Pricing</a></li>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">Feedback</a></li>
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">About <b class="caret"></b></a>
-                        <ul class="dropdown-menu">
-                            <li><a href="#">Board of Members</a></li>
-                            <li><a href="#">Developers Team</a></li>
-                            <li><a href="#">Designing Team</a></li>
-                            <li class="divider"></li>
-                            <li><a href="#">Investors</a></li>
-                            <li><a href="#">Share holders</a></li>
-                        </ul>
-                    </li>
-                </ul>
-            </div>
+<div class="navbar navbar-default">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar-content">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="#">SitePoint</a>
+        </div>
+        <div class="collapse navbar-collapse" id="mynavbar-content">
+            <ul class="nav navbar-nav">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Feedback</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">About <b class="caret"></b></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Board of Members</a></li>
+                        <li><a href="#">Developers Team</a></li>
+                        <li><a href="#">Designing Team</a></li>
+                        <li class="divider"></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Share holders</a></li>
+                    </ul>
+                </li>
+            </ul>
         </div>
     </div>
+</div>
 ```
 
 最终展现结果为:
