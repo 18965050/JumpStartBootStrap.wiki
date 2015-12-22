@@ -1,70 +1,70 @@
 # Page Component
 
 ##Page Header
-`page-header`ÑùÊ½Ò»°ã·ÅÔÚ`<div>`±êÇ©ÖĞ
+`page-header`æ ·å¼ä¸€èˆ¬æ”¾åœ¨`<div>`æ ‡ç­¾ä¸­
 
 ***
 ##Panel
 ![panel](attachment/img/panel.png)
 
-panelÓÉÈı²¿·Ö×é³É:
+panelç”±ä¸‰éƒ¨åˆ†ç»„æˆ:
 
-* `panel-head`: Ãæ°åÍ·
-* `panel-body`: Ãæ°åÖ÷Ìå
-* `panel-footer`: Ãæ°åÎ²
-panelÖĞÃ¿²¿·Ö¶¼ÊÇ¿ÉÑ¡µÄ
+* `panel-head`: é¢æ¿å¤´
+* `panel-body`: é¢æ¿ä¸»ä½“
+* `panel-footer`: é¢æ¿å°¾
+panelä¸­æ¯éƒ¨åˆ†éƒ½æ˜¯å¯é€‰çš„
 
 
-|  ÑùÊ½    | ÑÕÉ«     |
+|  æ ·å¼    | é¢œè‰²     |
 | :----------- | :----------: |
 | `panel-primary` | dark blue |
 | `panel-success` | green |
 | `panel-info` | sky blue |
 | `panel-warning` | yellow |
 | `panel-danger` | red |
-[panelÑÕÉ«·ÖÀà]
+[panelé¢œè‰²åˆ†ç±»]
 
 ***
 ##Media
-MediaÒ»°ãÓÃÔÚÍ¼Æ¬»ò¶¯»­ÓëÎÄ×ÖÏà½áºÏµÄµØ·½. ±ÈÈçuser profileËµÃ÷µÈµÈ. `pull-left`»ò`pull-right`À´ËµÃ÷media·ÅÖÃÎ»ÖÃ
-media°üº¬Á½²¿·ÖÄÚÈİ:
+Mediaä¸€èˆ¬ç”¨åœ¨å›¾ç‰‡æˆ–åŠ¨ç”»ä¸æ–‡å­—ç›¸ç»“åˆçš„åœ°æ–¹. æ¯”å¦‚user profileè¯´æ˜ç­‰ç­‰. `pull-left`æˆ–`pull-right`æ¥è¯´æ˜mediaæ”¾ç½®ä½ç½®
+mediaåŒ…å«ä¸¤éƒ¨åˆ†å†…å®¹:
 
-* `media-object`:±ÈÈçÍ¼Æ¬»òvideo
-* `media-body`: Ö÷Ìå. ÓÖ°üº¬`media-heading`ÑùÊ½ºÍÊµ¼ÊÄÚÈİ(textual content)
+* `media-object`:æ¯”å¦‚å›¾ç‰‡æˆ–video
+* `media-body`: ä¸»ä½“. åˆåŒ…å«`media-heading`æ ·å¼å’Œå®é™…å†…å®¹(textual content)
 
-mediaÒ²¿ÉÒÔ½øĞĞÇ¶Ì×
+mediaä¹Ÿå¯ä»¥è¿›è¡ŒåµŒå¥—
 ![panel](attachment/img/nested-media.png)
 
 ***
 ##Thumbnails
-thumbnailÒ»°ãÓÃÓÚÍ¼Æ¬»òÊÓÆÁ, ÍâÃæ¼ÓÁË¸ö¿É±à¼­µÄ¿ò×Ó
-thumbnailÒ²¿ÉÒÔ°üº¬±êÌâ(`caption`)
+thumbnailä¸€èˆ¬ç”¨äºå›¾ç‰‡æˆ–è§†å±, å¤–é¢åŠ äº†ä¸ªå¯ç¼–è¾‘çš„æ¡†å­
+thumbnailä¹Ÿå¯ä»¥åŒ…å«æ ‡é¢˜(`caption`)
 
 ![panel](attachment/img/thumbnail.png)
 
 ***
 ##List Group
-`list-group`Ò»°ãºÍ`list-group-item`ÑùÊ½Ò»ÆğÊ¹ÓÃ,ÓÃÓÚ`<ul>`,`<li>`»ò`<div>`±êÇ©
-`list-group`Ò²¿É½áºÏ`badge`ÑùÊ½À´ÏÔÊ¾Êı×Ö
+`list-group`ä¸€èˆ¬å’Œ`list-group-item`æ ·å¼ä¸€èµ·ä½¿ç”¨,ç”¨äº`<ul>`,`<li>`æˆ–`<div>`æ ‡ç­¾
+`list-group`ä¹Ÿå¯ç»“åˆ`badge`æ ·å¼æ¥æ˜¾ç¤ºæ•°å­—
 
-|  ÑùÊ½    | ÑÕÉ«     |
+|  æ ·å¼    | é¢œè‰²     |
 | :----------- | :----------: |
 | `list-group-item-success` | green |
 | `list-group-item-info` | sky blue |
 | `list-group-item-warning` | yellow |
 | `list-group-item-danger` | red |
-[list-group-itemÑÕÉ«·ÖÀà] 
+[list-group-itemé¢œè‰²åˆ†ç±»] 
 
 ***
 #Navigation Component
 
-##navs
-* `nav`½áºÏ`nav-tabs`»ò`nav-pills`À´Õ¹Ê¾µ¼º½
-* Ê¹ÓÃ`nav-stacked`À´Õ¹Ê¾Êú×´µÄµ¼º½
+##Navs
+* `nav`ç»“åˆ`nav-tabs`æˆ–`nav-pills`æ¥å±•ç¤ºå¯¼èˆª
+* ä½¿ç”¨`nav-stacked`æ¥å±•ç¤ºç«–çŠ¶çš„å¯¼èˆª
 
-##navbar
-navbarÊÇBooStrapÖĞÒ»¸ö·Ç³£Áé»îµÄÑùÊ½, ¿ÉÒÔºÍºÜ¶àÆäËûµÄÑùÊ½Ïà½áºÏ
-ÈçÏÂµÄÒ»¶Î´úÂë:
+##NavBar
+navbaræ˜¯BooStrapä¸­ä¸€ä¸ªéå¸¸çµæ´»çš„æ ·å¼, å¯ä»¥å’Œå¾ˆå¤šå…¶ä»–çš„æ ·å¼ç›¸ç»“åˆ
+å¦‚ä¸‹çš„ä¸€æ®µä»£ç :
 ```
     <div class="navbar navbar-default">
         <div class="container-fluid">
@@ -100,10 +100,101 @@ navbarÊÇBooStrapÖĞÒ»¸ö·Ç³£Áé»îµÄÑùÊ½, ¿ÉÒÔºÍºÜ¶àÆäËûµÄÑùÊ½Ïà½áºÏ
     </div>
 ```
 
-×îÖÕÕ¹ÏÖ½á¹ûÎª:
+æœ€ç»ˆå±•ç°ç»“æœä¸º:
 ![panel](attachment/img/navbar.png)
 
 ***
 ##Breadcrumb
-`breadcrumb`Ö¸µÄÊÇÃæ°üĞ¼µ¼º½,ÓÃÔÚ`<ol>`ºÍ`<li>`ÑùÊ½ÖĞ
+`breadcrumb`æŒ‡çš„æ˜¯é¢åŒ…å±‘å¯¼èˆª,ç”¨åœ¨`<ol>`å’Œ`<li>`æ ·å¼ä¸­
 ![panel](attachment/img/breadcrumb.png)
+
+# StandOut
+##Label
+|  æ ·å¼    | é¢œè‰²     |
+| :----------- | :----------: |
+| `label-default` | gray |
+| `label-primary` | dark blue |
+| `label-success` | green |
+| `label-info` | light blue |
+| `label-warning` | orange |
+| `label-danger` | red |
+[labelé¢œè‰²åˆ†ç±»] 
+
+***
+##Button
+|  æ ·å¼    | é¢œè‰²     |
+| :----------- | :----------: |
+| `btn-default` | white |
+| `btn-primary` | dark blue |
+| `btn-success` | green |
+| `btn-info` | light blue |
+| `btn-warning` | orange |
+| `btn-danger` | red |
+[Buttoné¢œè‰²åˆ†ç±»] 
+
+|  æ ·å¼    | å¤§å°     |
+| :----------- | :----------: |
+| `btn-lg` | å¤§ |
+| `btn-sm` | å° |
+| `btn-xs` | æå° |
+[Buttonå°ºå¯¸åˆ†ç±»] 
+
+***
+##Glyphicons
+glyphiconç”¨æ¥å±•ç¤ºå°å›¾æ ‡,å®é™…ä¸Šä½¿ç”¨æ ·å¼æ¥è¿›è¡Œå±•ç°, å¹¶ä¸æ˜¯çœŸæ­£çš„å›¾ç‰‡
+å¯åœ¨[http://glyphicons.com](http://glyphicons.com "glyphiconsç½‘ç«™")ä¸ŠæŸ¥çœ‹æ‰€æœ‰çš„glyphicons
+
+***
+##Wells
+`well`æ ·å¼ç”¨äºåœ¨æ–‡æœ¬ä¸ŠåŠ ä¸€è¾¹æ¡†, ç”¨äºæç¤ºæˆ–çªå‡ºçš„ä½œç”¨
+
+|  æ ·å¼    |   å¤§å°    |
+| :----------- | :----------: |
+| none | é»˜è®¤ |
+| `well-lg` | å¤§ |
+| `well-sm` | å° |
+[wellå°ºå¯¸åˆ†ç±»] 
+
+***
+##Badges
+`badge`æ ·å¼å’Œ`label`æ ·å¼ç±»ä¼¼, åªä¸è¿‡labelæ˜¯é•¿æ–¹å½¢, è€Œbadgeæ˜¯åœ†è§’æ ·å¼
+
+#Forms
+##Basic Form
+`form`å’Œ`form-group`æ ·å¼
+
+![panel](attachment/img/basic-form.png)
+
+***
+##Horizontal Form
+å°†`form`æ›¿æ¢ä¸º`form-horizontal`,å³å˜æˆhorizontal form
+
+![panel](attachment/img/horizontal-form.png)
+
+***
+##Inline Form
+inline formå°†æ‰€æœ‰formå…ƒç´ æ”¾åœ¨ä¸€è¡Œ, å…¶æ ·å¼ä¸º`form-inline`
+
+![panel](attachment/img/inline-form.png)
+
+***
+##Helpers
+BootStrapå¯¹è¡¨å•inputå…ƒç´ æœ‰ä¸€äº›é¢œè‰²å’Œå°ºå¯¸æ ·å¼:
+
+|  æ ·å¼    |   é¢œè‰²    |
+| :----------- | :----------: |
+| `has-success` | green |
+| `has-warning` | orange |
+| `well-sm` | red |
+[inputå…ƒç´ é¢œè‰²æ ·å¼] 
+
+
+|  æ ·å¼    |   å¤§å°    |
+| :----------- | :----------: |
+| none | é»˜è®¤ |
+| `input-lg` | å¤§ |
+| `input-sm` | å° |
+[inputå…ƒç´ å°ºå¯¸åˆ†ç±»]
+
+
+
